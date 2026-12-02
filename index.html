@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puro Charme | Roupas e acessórios em Conceição do Rio Verde</title>
+<meta name="description" content="Puro Charme Roupas & Acessórios, em Conceição do Rio Verde (MG). Conjuntos, vestidos, blusas e acessórios. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#0F4C3A">
+<meta property="og:title" content="Puro Charme | Roupas e acessórios">
+<meta property="og:description" content="Vista-se para você. Peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230F4C3A'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='34' fill='%23F4B6C2'%3EPC%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Puro Charme Roupas & Acessórios",
+  "telephone": "+55 35 99227-6749",
+  "address": { "@type": "PostalAddress", "addressLocality": "Conceição do Rio Verde", "addressRegion": "MG", "addressCountry": "BR" },
+  "sameAs": ["https://www.instagram.com/__puro_charme"]
+}
+</script>
+
+<style>
+  :root{
+    --emerald:#0F4C3A;
+    --emerald-2:#0A3A2C;
+    --rose:#F4B6C2;
+    --rose-hot:#E8517A;
+    --blush:#FDF1F3;
+    --gold:#D9A441;
+    --ink:#14221D;
+    --muted:#4E5F58;
+    --white:#FFFFFF;
+    --zap:#25D366;
+    --serif:"DM Serif Display", Georgia, serif;
+    --sans:"Outfit", system-ui, sans-serif;
+    --wrap:1220px;
+    --pad:clamp(20px,5vw,56px);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; overflow-x:clip}
+  body{margin:0; background:var(--blush); color:var(--ink); font-family:var(--sans); font-weight:500; font-size:1.0625rem; line-height:1.6; overflow-x:clip; -webkit-font-smoothing:antialiased}
+  img{max-width:100%; display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--rose-hot); outline-offset:3px; border-radius:6px}
+  .wrap{max-width:var(--wrap); margin:0 auto; padding:0 var(--pad); position:relative}
+  [hidden]{display:none !important}
+
+  h1,h2,h3{font-family:var(--serif); font-weight:400; margin:0; letter-spacing:-.01em; line-height:1}
+  h1{font-size:clamp(3.2rem,8vw,7.4rem)}
+  h2{font-size:clamp(2.5rem,6vw,4.8rem)}
+  h3{font-size:1.4rem; line-height:1.15}
+  em{font-style:italic}
+  p{margin:0 0 1em; max-width:58ch}
+  .lead{font-size:clamp(1.125rem,1.7vw,1.35rem); line-height:1.55}
+  .muted{color:var(--muted)}
+  section{padding:clamp(80px,10vw,136px) 0}
+  .sec-head{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:20px 64px; align-items:end; margin-bottom:clamp(36px,5vw,60px)}
+  .sec-head p{margin:0}
+  @media (max-width:860px){ .sec-head{grid-template-columns:minmax(0,1fr)} }
+
+  /* ---------- botões ---------- */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:.6em; text-decoration:none; font:600 1.05rem var(--sans);
+    padding:1em 1.6em; border-radius:999px; border:0; background:var(--rose-hot); color:#fff; cursor:pointer;
+    position:relative; overflow:hidden; isolation:isolate; transition:transform .2s, background .2s, color .2s, box-shadow .2s;
+    box-shadow:0 10px 24px rgba(232,81,122,.3)}
+  .btn svg{width:1.3em; height:1.3em; flex:none}
+  .btn::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%); transform:translateX(-120%); animation:shine 4s ease-in-out infinite}
+  .btn:hover{transform:translateY(-3px); box-shadow:0 16px 30px rgba(232,81,122,.38)}
+  .btn--zap{background:var(--zap); color:#062B12; box-shadow:0 10px 24px rgba(37,211,102,.3)}
+  .btn--zap:hover{box-shadow:0 16px 30px rgba(37,211,102,.4)}
+  .btn--line{background:transparent; color:currentColor; box-shadow:inset 0 0 0 2px currentColor}
+  .btn--line::after{display:none}
+  .btn--line:hover{box-shadow:inset 0 0 0 2px currentColor; background:rgba(255,255,255,.1)}
+  @keyframes shine{0%,62%{transform:translateX(-120%)} 100%{transform:translateX(120%)}}
+
+  .progress{position:fixed; left:0; top:0; height:3px; width:100%; z-index:60; background:var(--gold); transform-origin:0 50%; transform:scaleX(var(--p,0)); pointer-events:none}
+
+  /* ---------- topo ---------- */
+  .top{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--blush) 88%, transparent); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid #EBD3D8}
+  .top .wrap{display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px}
+  .logo{text-decoration:none; line-height:1; white-space:nowrap}
+  .logo b{display:block; font:italic 400 1.75rem var(--serif); color:var(--emerald)}
+  .logo small{display:block; font-size:.72rem; font-weight:600; letter-spacing:.06em; color:var(--muted); margin-top:3px}
+  .nav{display:flex; align-items:center; gap:28px}
+  .nav a:not(.btn){text-decoration:none; font-weight:600; position:relative}
+  .nav a:not(.btn)::after{content:""; position:absolute; left:0; right:0; bottom:-4px; height:2px; background:var(--rose-hot); transform:scaleX(0); transform-origin:left; transition:transform .3s}
+  .nav a:not(.btn):hover::after{transform:scaleX(1)}
+  .nav .btn{padding:.65em 1.15em; font-size:.95rem}
+  @media (max-width:940px){ .nav a:not(.btn){display:none} }
+  @media (max-width:420px){ .logo b{font-size:1.45rem} .logo small{font-size:.64rem} .nav .btn{padding:.6em .95em} }
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--emerald); color:var(--blush); padding:clamp(48px,7vw,96px) 0 clamp(90px,10vw,140px); overflow:hidden; position:relative; isolation:isolate}
+  .hero::before{content:""; position:absolute; z-index:-1; width:70vw; height:70vw; max-width:900px; max-height:900px; right:-15%; top:-20%; border-radius:50%;
+    background:radial-gradient(closest-side, rgba(244,182,194,.25), transparent)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:56px; align-items:center}
+  .hero h1{color:#fff}
+  .hero h1 .ln{display:block; overflow:hidden; padding-bottom:.08em}
+  .hero h1 .ln > span{display:inline-block; animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+  .hero h1 .ln:nth-child(2) > span{animation-delay:.14s; color:var(--rose)}
+  @keyframes rise{from{transform:translateY(110%)}}
+  .hero .lead{margin:28px 0 34px; color:#E3EFE9}
+  .hero-ctas{display:flex; flex-wrap:wrap; gap:12px}
+  .insta{display:inline-flex; align-items:center; gap:10px; margin-top:28px; font-weight:600; text-decoration:none; color:var(--rose)}
+  .insta svg{width:22px; height:22px}
+  .insta:hover{color:#fff}
+
+  /* colagem de fotos */
+  .collage{position:relative; aspect-ratio:1/1.08; width:min(100%,520px); margin-inline:auto}
+  .frame{position:absolute; border-radius:20px; overflow:hidden; border:8px solid #fff; box-shadow:0 28px 60px rgba(0,0,0,.35); background:var(--rose); animation:floaty 6s ease-in-out infinite}
+  .frame img{width:100%; height:100%; object-fit:cover}
+  .frame--a{left:22%; top:0; width:56%; aspect-ratio:3/4.3; border-radius:999px 999px 20px 20px; z-index:2}
+  .frame--b{left:0; bottom:4%; width:38%; aspect-ratio:3/4; transform:rotate(-8deg); animation-delay:-2s; animation-duration:7s}
+  .frame--c{right:0; bottom:10%; width:36%; aspect-ratio:1; border-radius:50%; transform:rotate(6deg); animation-delay:-4s; z-index:3}
+  @keyframes floaty{50%{translate:0 -12px}}
+  .badge{position:absolute; z-index:5; left:-2%; top:6%; width:128px; height:128px; border-radius:50%; background:var(--gold); color:var(--emerald-2); display:grid; place-items:center; text-decoration:none; box-shadow:0 14px 30px rgba(0,0,0,.25)}
+  .badge svg.ring{position:absolute; inset:0; width:100%; height:100%; animation:spin 18s linear infinite}
+  .badge svg.ring text{font:600 10.5px var(--sans); letter-spacing:.16em; fill:var(--emerald-2)}
+  .badge b{font:italic 400 2.2rem var(--serif)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:minmax(0,1fr)} .collage{width:min(92%,440px)} .badge{width:104px; height:104px} .badge b{font-size:1.8rem} }
+
+  /* espaço reservado para foto/vídeo */
+  .ph{width:100%; height:100%; display:grid; place-content:center; justify-items:center; gap:10px; text-align:center; padding:16px;
+    background:linear-gradient(160deg, var(--rose), #FBDDE4); color:var(--emerald); font-weight:600; font-size:.9rem}
+  .ph svg{width:44px; height:44px}
+  .ph.v2{background:linear-gradient(160deg, var(--emerald), #18694F); color:var(--rose)}
+  .ph.v3{background:linear-gradient(160deg, #F1CB80, var(--gold)); color:var(--emerald-2)}
+
+  /* ---------- faixa ---------- */
+  .band{background:var(--rose); color:var(--emerald-2); overflow:hidden; transform:rotate(-1.8deg); margin:-30px -4vw 0; position:relative; z-index:5; box-shadow:0 14px 30px rgba(15,76,58,.2)}
+  .band-track{display:flex; width:max-content; animation:marquee 30s linear infinite}
+  .band span{display:inline-flex; align-items:center; gap:24px; padding:16px 12px; font:italic 400 clamp(1.6rem,3vw,2.5rem) var(--serif); white-space:nowrap}
+  .band span::after{content:"✦"; font-style:normal; font-size:.55em; color:var(--rose-hot)}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+
+  /* ---------- vitrine ---------- */
+  .filters{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:30px}
+  .filter{font:600 1rem var(--sans); padding:.7em 1.25em; border-radius:999px; border:1.5px solid var(--emerald); background:transparent; color:var(--emerald); cursor:pointer; transition:background .2s, color .2s, transform .15s}
+  .filter:hover{transform:translateY(-2px)}
+  .filter[aria-pressed="true"]{background:var(--emerald); color:#fff}
+  .shop{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px}
+  .item{background:#fff; border-radius:22px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 2px 0 #EBD3D8;
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; animation:cardIn .55s cubic-bezier(.2,.8,.2,1) both}
+  .item:hover{transform:translateY(-8px); box-shadow:0 24px 40px rgba(15,76,58,.14)}
+  @keyframes cardIn{from{opacity:0; transform:translateY(24px)}}
+  .item .pic{all:unset; display:block; width:100%; cursor:zoom-in; aspect-ratio:4/5; overflow:hidden; position:relative}
+  .item .pic:focus-visible{outline:3px solid var(--rose-hot); outline-offset:-4px}
+  .item .pic img{width:100%; height:100%; object-fit:cover; transition:transform .8s}
+  .item:hover .pic img, .item:hover .pic .ph{transform:scale(1.05)}
+  .item .pic .ph{transition:transform .8s}
+  .item .ref{position:absolute; left:12px; top:12px; z-index:2; background:#fff; color:var(--emerald); border-radius:999px; font:700 .78rem var(--sans); padding:4px 11px}
+  .item .body{padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1}
+  .item h3{font-size:1.25rem; flex:1}
+  .item .want{display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:.95rem; text-decoration:none; color:var(--emerald)}
+  .item .want svg{width:20px; height:20px; color:#11A650}
+  .item .want:hover{color:var(--rose-hot)}
+  .more-wrap{display:flex; justify-content:center; margin-top:38px}
+  .more-wrap .btn{background:var(--emerald); box-shadow:0 10px 24px rgba(15,76,58,.25)}
+  @media (max-width:1000px){ .shop{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (max-width:700px){
+    .shop{grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px} .item{border-radius:18px} .item .body{padding:12px} .item h3{font-size:1.05rem} .item .want{font-size:.86rem}
+    .filters{flex-wrap:nowrap; overflow-x:auto; margin:0 calc(var(--pad) * -1) 22px; padding:4px var(--pad) 8px; scrollbar-width:none} .filters::-webkit-scrollbar{display:none} .filter{flex:none}
+  }
+
+  /* ---------- frase ---------- */
+  .manifesto{background:var(--gold); color:var(--emerald-2); text-align:center; overflow:hidden; position:relative}
+  .manifesto p{font:italic 400 clamp(2rem,5vw,4.2rem)/1.12 var(--serif); max-width:20ch; margin:0 auto}
+  .manifesto p span{display:inline-block; opacity:.15; transition:opacity .5s}
+  .manifesto p span.on{opacity:1}
+  .manifesto small{display:block; margin-top:28px; font:600 1rem var(--sans)}
+
+  /* ---------- provador ---------- */
+  .provador{background:var(--emerald); color:var(--blush); overflow:hidden}
+  .provador h2{color:#fff}
+  .provador .sec-head p{color:#D7E7E0}
+  .reel{display:grid; grid-auto-flow:column; grid-auto-columns:clamp(220px,24vw,290px); gap:24px; overflow-x:auto; scroll-snap-type:x mandatory;
+    padding:24px calc(50vw - 50%) 40px; margin:0 calc(50% - 50vw); scroll-padding-inline:calc(50vw - 50%); scrollbar-width:none; cursor:grab; overscroll-behavior-x:contain}
+  .reel::-webkit-scrollbar{display:none}
+  .reel.drag{cursor:grabbing; scroll-snap-type:none}
+  .reel.drag *{pointer-events:none}
+  .clip{scroll-snap-align:center; background:#fff; padding:8px; border-radius:26px; transform:rotate(var(--r,0deg)); transition:transform .35s cubic-bezier(.2,.8,.2,1); box-shadow:0 24px 50px rgba(0,0,0,.3)}
+  .clip:nth-child(odd){--r:-2deg} .clip:nth-child(even){--r:2deg; margin-top:28px}
+  .clip:hover{transform:rotate(0) translateY(-6px)}
+  .clip .play{all:unset; cursor:pointer; display:block; width:100%; position:relative; aspect-ratio:9/16; border-radius:19px; overflow:hidden; background:var(--emerald-2)}
+  .clip .play .ph{position:absolute; inset:0}
+  .clip video{width:100%; height:100%; object-fit:cover; display:block}
+  .clip .num{position:absolute; left:10px; top:10px; z-index:2; background:var(--rose-hot); color:#fff; border-radius:999px; font:700 .78rem var(--sans); padding:4px 11px}
+  .clip .want{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:10px; padding:10px; border-radius:999px; background:var(--zap);
+    font-weight:700; font-size:.95rem; text-decoration:none; color:#062B12}
+  .clip .want svg{width:20px; height:20px}
+  .reel-foot{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap}
+  .reel-nav{display:flex; gap:10px}
+  .reel-nav button{width:54px; height:54px; border-radius:50%; border:0; background:#fff; color:var(--emerald); font-size:1.6rem; cursor:pointer; transition:background .2s, transform .15s}
+  .reel-nav button:hover{background:var(--rose); transform:translateY(-2px)}
+  .hint{display:inline-flex; gap:8px; align-items:center; font-weight:600}
+  .hint i{font-style:normal; display:inline-block; animation:nudge 1.3s ease-in-out infinite}
+  @keyframes nudge{50%{transform:translateX(8px)}}
+  @media (max-width:700px){ .reel{grid-auto-columns:64vw; gap:16px} .reel-nav{display:none} }
+
+  /* ---------- monte seu pedido ---------- */
+  .order-grid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:48px 72px; align-items:start}
+  .field{margin-bottom:30px}
+  .field > b{display:block; font:400 1.5rem var(--serif); margin-bottom:14px; color:var(--emerald)}
+  .field > b small{font:500 .9rem var(--sans); color:var(--muted); margin-left:6px}
+  .opts{display:flex; flex-wrap:wrap; gap:10px}
+  .opt{font:600 1rem var(--sans); padding:.7em 1.2em; border-radius:999px; border:1.5px solid var(--emerald); background:#fff; color:var(--emerald); cursor:pointer; transition:background .2s, color .2s, transform .15s}
+  .opt:hover{transform:translateY(-2px)}
+  .opt[aria-pressed="true"]{background:var(--rose-hot); border-color:var(--rose-hot); color:#fff}
+  .opt.size{min-width:58px}
+  .order input{width:100%; max-width:420px; font:500 1.05rem var(--sans); padding:.9em 1.1em; border-radius:16px; border:1.5px solid var(--emerald); background:#fff; color:var(--ink)}
+  .order input:focus{outline:none; border-color:var(--rose-hot); box-shadow:0 0 0 4px rgba(232,81,122,.15)}
+  .phone{background:#ECE5DD; border-radius:32px; border:8px solid var(--emerald); overflow:hidden; box-shadow:0 30px 60px rgba(15,76,58,.25); position:sticky; top:96px}
+  .phone-top{background:#075E54; color:#fff; padding:14px 18px; display:flex; align-items:center; gap:12px; font-weight:600}
+  .phone-top i{width:38px; height:38px; border-radius:50%; background:var(--rose); color:var(--emerald); display:grid; place-items:center; font:italic 400 1.1rem var(--serif)}
+  .phone-top small{display:block; font-weight:400; opacity:.8; font-size:.8rem}
+  .chat{padding:22px 16px 18px; min-height:220px; display:flex; flex-direction:column; justify-content:flex-end}
+  .bubble{align-self:flex-end; max-width:88%; background:#DCF8C6; border-radius:14px 14px 4px 14px; padding:12px 14px 8px; font-size:1rem; line-height:1.45; box-shadow:0 1px 1px rgba(0,0,0,.12); animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+  .bubble time{display:block; text-align:right; font-size:.72rem; color:#667; margin-top:4px}
+  @keyframes pop{from{transform:scale(.92) translateY(8px); opacity:.4}}
+  .phone .btn{margin:0 16px 18px; width:calc(100% - 32px)}
+  @media (max-width:900px){ .order-grid{grid-template-columns:minmax(0,1fr)} .phone{position:static} }
+
+  /* ---------- feedbacks ---------- */
+  .love{background:#fff}
+  .prints{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; align-items:start}
+  .print{all:unset; box-sizing:border-box; cursor:zoom-in; display:block; width:100%; background:var(--blush); padding:8px; border-radius:20px; box-shadow:0 18px 40px rgba(15,76,58,.15); transform:rotate(var(--r,0deg)); transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .print:hover, .print:focus-visible{transform:rotate(0) scale(1.04); position:relative; z-index:2}
+  .print img, .print .ph{width:100%; border-radius:14px; aspect-ratio:9/16}
+  .print:nth-child(1){--r:-3deg} .print:nth-child(2){--r:2.5deg; margin-top:40px} .print:nth-child(3){--r:-1.5deg} .print:nth-child(4){--r:3deg; margin-top:56px}
+  @media (max-width:1000px){ .prints{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:min(66vw,280px); overflow-x:auto; scroll-snap-type:x mandatory; padding:20px var(--pad) 30px; margin:0 calc(var(--pad) * -1); scrollbar-width:none} .prints::-webkit-scrollbar{display:none} .print{scroll-snap-align:center; margin-top:0 !important} }
+
+  /* ---------- como comprar ---------- */
+  .steps{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; counter-reset:s}
+  .steps li{counter-increment:s; background:#fff; border-radius:24px; padding:32px 28px}
+  .steps li::before{content:counter(s); display:grid; place-items:center; width:58px; height:58px; border-radius:50%; background:var(--emerald); color:var(--rose); font:italic 400 1.8rem var(--serif); margin-bottom:18px}
+  .steps p{margin:8px 0 0; color:var(--muted)}
+  @media (max-width:860px){ .steps{grid-template-columns:minmax(0,1fr)} }
+
+  /* ---------- faq ---------- */
+  .faq-grid{display:grid; grid-template-columns:minmax(0,4fr) minmax(0,7fr); gap:24px 72px; align-items:start}
+  .faq details{background:#fff; border-radius:20px; margin-bottom:12px; transition:box-shadow .2s}
+  .faq details[open]{box-shadow:0 14px 30px rgba(15,76,58,.1)}
+  .faq summary{list-style:none; cursor:pointer; padding:22px 66px 22px 24px; position:relative; font-weight:600; font-size:1.1rem}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+"; position:absolute; right:16px; top:50%; width:36px; height:36px; margin-top:-18px; border-radius:50%; display:grid; place-items:center;
+    background:var(--emerald); color:#fff; font-size:1.4rem; font-weight:400; transition:transform .3s, background .3s}
+  .faq details[open] summary::after{transform:rotate(45deg); background:var(--rose-hot)}
+  .faq details p{margin:0; padding:0 24px 22px; color:var(--muted)}
+  @media (max-width:860px){ .faq-grid{grid-template-columns:minmax(0,1fr)} }
+
+  /* ---------- final ---------- */
+  .final{background:var(--rose-hot); color:#fff; text-align:center; position:relative; overflow:hidden; isolation:isolate}
+  .final::before{content:""; position:absolute; z-index:-1; left:50%; top:50%; width:900px; height:900px; margin:-450px 0 0 -450px; border-radius:50%;
+    background:radial-gradient(closest-side, rgba(255,255,255,.28), transparent); animation:breathe 6s ease-in-out infinite}
+  @keyframes breathe{50%{transform:scale(1.15)}}
+  .final h2{font-size:clamp(2.8rem,8vw,6.6rem); max-width:13ch; margin:0 auto 24px; color:#fff}
+  .final p{margin:0 auto 34px; font-weight:500}
+  .final .btn{font-size:1.15rem; padding:1.1em 2em}
+
+  footer{background:var(--emerald-2); color:#CFE0D9; padding:36px 0 100px; font-size:.95rem}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:16px 32px; justify-content:space-between; align-items:center}
+  footer b{font:italic 400 1.4rem var(--serif); color:#fff; display:block}
+  footer a{color:#fff; text-decoration:none; font-weight:600}
+  footer a:hover{color:var(--rose)}
+  footer nav{display:flex; gap:24px}
+
+  .float{position:fixed; right:18px; bottom:18px; z-index:50; width:62px; height:62px; border-radius:50%; display:grid; place-items:center;
+    background:var(--zap); color:#fff; box-shadow:0 10px 26px rgba(10,58,44,.35); transition:transform .2s}
+  .float::before{content:""; position:absolute; inset:0; border-radius:50%; border:2px solid var(--zap); animation:pulse 2.4s ease-out infinite}
+  .float:hover{transform:scale(1.07)}
+  .float svg{width:32px; height:32px}
+  @keyframes pulse{from{transform:scale(1); opacity:.8} to{transform:scale(1.6); opacity:0}}
+
+  /* lightbox */
+  #lightbox{border:0; padding:0; background:transparent; max-width:min(94vw,760px); overflow:visible}
+  #lightbox::backdrop{background:rgba(10,58,44,.92); backdrop-filter:blur(4px)}
+  #lightbox figure{margin:0}
+  #lightbox img, #lightbox video, #lightbox .ph{max-height:74vh; width:auto; max-width:100%; margin:0 auto; border-radius:20px; border:4px solid #fff; display:block}
+  #lightbox .ph{display:grid; width:min(80vw,420px); aspect-ratio:4/5}
+  #lightbox figcaption{color:#fff; text-align:center; margin:14px auto 12px; font:italic 400 1.4rem var(--serif)}
+  #lightbox .acts{display:flex; justify-content:center}
+  #lightbox .close{position:fixed; top:16px; right:16px; z-index:3; width:46px; height:46px; border-radius:50%; border:0; background:#fff; color:var(--emerald); font-size:1.6rem; cursor:pointer}
+  #lightbox .nav-btn{position:fixed; top:50%; margin-top:-26px; z-index:3; width:52px; height:52px; border-radius:50%; border:0; background:#fff; color:var(--emerald); font-size:1.6rem; cursor:pointer}
+  #lightbox .prev{left:14px} #lightbox .next{right:14px}
+  #lightbox .count{position:fixed; left:50%; top:20px; transform:translateX(-50%); z-index:3; color:#fff; font-weight:600; background:rgba(0,0,0,.3); padding:4px 12px; border-radius:999px}
+
+  .rv-t{opacity:0; transform:translateY(40px); transition:opacity .8s, transform .8s cubic-bezier(.2,.8,.2,1)}
+  .rv-t.in{opacity:1; transform:none}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none !important; transition:none !important}
+    .rv-t{opacity:1; transform:none}
+    .manifesto p span{opacity:1}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.89.86 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.35-.41.47-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2.5h10A4.5 4.5 0 0 1 21.5 7v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-hanger" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5a4.5 4.5 0 1 1 6.2 4.2c-1 .4-1.7 1.3-1.7 2.4V22M24 22 5 34.5c-1.4.9-.8 3 .9 3h36.2c1.7 0 2.3-2.1.9-3L24 22"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 17h30l-2.4 22.5a3 3 0 0 1-3 2.5H14.4a3 3 0 0 1-3-2.5L9 17Zm8 0v-3a7 7 0 0 1 14 0v3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.4"/><path fill="currentColor" d="M20 16.5v15l12-7.5-12-7.5Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" d="M8 10h32a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H20l-9 7v-7H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3Z"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M14 19h20M14 25h13"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#inicio" class="logo"><b>Puro Charme</b><small>roupas &amp; acessórios</small></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#provador">Provador</a>
+      <a href="#pedido">Monte seu pedido</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn btn--zap" data-zap="Olá! Vim pelo site da Puro Charme e quero ver os lançamentos." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Comprar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- TOPO -->
+  <section class="hero" aria-labelledby="t-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="t-hero"><span class="ln"><span>Vista-se</span></span><span class="ln"><span><em>para você.</em></span></span></h1>
+        <p class="lead">A vida acontece todos os dias, e cada um deles merece ser vivido com beleza, autoestima e muito charme. Roupas e acessórios em Conceição do Rio Verde.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--zap" data-zap="Olá! Vim pelo site da Puro Charme e quero ver os lançamentos." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Ver lançamentos no WhatsApp</a>
+          <a class="btn btn--line" href="#vitrine">Ver a vitrine</a>
+        </div>
+        <a class="insta" href="https://www.instagram.com/__puro_charme" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@__puro_charme</a>
+      </div>
+      <div class="collage" id="collage">
+        <a class="badge" href="#vitrine" aria-label="Ver a vitrine">
+          <svg class="ring" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+            <text><textPath href="#circ">Puro charme ✦ roupas &amp; acessórios ✦ </textPath></text></svg>
+          <b aria-hidden="true">PC</b>
+        </a>
+        <div class="frame frame--a"></div>
+        <div class="frame frame--b"></div>
+        <div class="frame frame--c"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band-track">
+      <span>Lançamentos</span><span>Conjuntos</span><span>Vestidos</span><span>Blusas</span><span>Acessórios</span><span>Vista-se para você</span>
+      <span>Lançamentos</span><span>Conjuntos</span><span>Vestidos</span><span>Blusas</span><span>Acessórios</span><span>Vista-se para você</span>
+    </div>
+  </div>
+
+  <!-- VITRINE -->
+  <section id="vitrine" aria-labelledby="t-vit">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="t-vit" class="rv-t">A <em>vitrine</em></h2>
+        <p class="muted">Filtre por tipo de peça, toque na foto para ampliar e em “Quero esse” para pedir. A mensagem vai com o número da referência.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar peças"></div>
+      <div class="shop" id="shop"></div>
+      <div class="more-wrap"><button class="btn" type="button" id="more">Ver mais peças</button></div>
+    </div>
+  </section>
+
+  <!-- FRASE -->
+  <section class="manifesto" aria-label="Frase da marca">
+    <div class="wrap">
+      <p id="manifesto">Um conjunto, infinitas possibilidades. Versatilidade que transforma o guarda-roupa.</p>
+      <small>Puro Charme</small>
+    </div>
+  </section>
+
+  <!-- PROVADOR -->
+  <section id="provador" class="provador" aria-labelledby="t-prov">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="t-prov" class="rv-t"><em>Provador</em></h2>
+        <p>As peças no corpo, do jeito que ficam de verdade. Arraste para o lado e toque no vídeo para assistir com som.</p>
+      </div>
+      <div class="reel" id="reel" aria-label="Vídeos do provador"></div>
+      <div class="reel-foot">
+        <span class="hint">Arraste para ver mais <i>→</i></span>
+        <div class="reel-nav"><button type="button" id="reel-prev" aria-label="Vídeos anteriores">‹</button><button type="button" id="reel-next" aria-label="Próximos vídeos">›</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MONTE SEU PEDIDO -->
+  <section id="pedido" class="order" aria-labelledby="t-ped">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="t-ped" class="rv-t">Monte seu <em>pedido</em></h2>
+        <p class="muted">Diga o que você procura, o tamanho e a cor. A mensagem vai sendo montada na telinha do WhatsApp e segue pronta para enviar.</p>
+      </div>
+      <div class="order-grid">
+        <div>
+          <div class="field"><b>O que você procura?</b><div class="opts" id="o-prod" role="group" aria-label="Peça"></div></div>
+          <div class="field"><b>Tamanho</b><div class="opts" id="o-size" role="group" aria-label="Tamanho"></div></div>
+          <div class="field"><b>Cor ou estilo <small>opcional</small></b><input id="o-cor" type="text" placeholder="Ex.: preto, floral, para festa" autocomplete="off"></div>
+        </div>
+        <div class="phone" aria-label="Prévia da mensagem">
+          <div class="phone-top"><i aria-hidden="true">PC</i><div>Puro Charme<small>WhatsApp</small></div></div>
+          <div class="chat"><div class="bubble" id="bubble" aria-live="polite"></div></div>
+          <a class="btn btn--zap" id="o-send" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Enviar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACKS -->
+  <section id="feedbacks" class="love" aria-labelledby="t-love">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="t-love" class="rv-t">Clientes com <em>charme</em></h2>
+        <p class="muted">Mensagens de quem já comprou com a gente. Toque no print para ler.</p>
+      </div>
+      <div class="prints" id="prints"></div>
+    </div>
+  </section>
+
+  <!-- COMO COMPRAR -->
+  <section aria-labelledby="t-how">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="t-how" class="rv-t">Como <em>comprar</em></h2><p class="muted">Simples, rápido e com atendimento de verdade, do jeitinho de loja de cidade.</p></div>
+      <ol class="steps">
+        <li><h3>Escolha a peça</h3><p>Na vitrine do site ou no nosso Instagram. Cada peça tem um número de referência.</p></li>
+        <li><h3>Chame no WhatsApp</h3><p>A gente confirma tamanho, cor, disponibilidade e valor.</p></li>
+        <li><h3>Receba ou retire</h3><p>Combinamos a melhor forma de a peça chegar até você.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="duvidas" aria-labelledby="t-faq" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <h2 id="t-faq" class="rv-t">Dúvidas</h2>
+      <div class="faq">
+        <details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp. Toque em “Quero esse” em qualquer peça da vitrine, e a mensagem já vai com o número da referência. Ou use o “Monte seu pedido”.</p></details>
+        <details><summary>Vocês enviam para outras cidades?</summary><p>Chame no WhatsApp com o seu CEP que a gente informa as opções e o prazo para a sua cidade.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>As formas de pagamento são informadas no WhatsApp, na hora de fechar o pedido.</p></details>
+        <details><summary>Posso trocar uma peça?</summary><p>Sim. Chame no WhatsApp para combinar a troca. A peça precisa estar sem uso e com a etiqueta.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" aria-labelledby="t-final">
+    <div class="wrap">
+      <h2 id="t-final">Vem cá! Deixa eu te mostrar os <em>lançamentos.</em></h2>
+      <p class="lead">Chame no WhatsApp e veja as peças que acabaram de chegar.</p>
+      <a class="btn btn--zap" data-zap="Olá! Vim pelo site da Puro Charme e quero ver os lançamentos." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Quero ver os lançamentos</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Puro Charme</b>© <span id="ano"></span> Puro Charme Roupas &amp; Acessórios · Conceição do Rio Verde, MG</div>
+    <nav aria-label="Redes">
+      <a href="https://www.instagram.com/__puro_charme" target="_blank" rel="noopener">Instagram</a>
+      <a data-zap="Olá! Vim pelo site da Puro Charme." href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="float" data-zap="Olá! Vim pelo site da Puro Charme e quero ver os lançamentos." href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#i-zap"/></svg></a>
+
+<dialog id="lightbox" aria-label="Foto ampliada">
+  <button class="close" type="button" aria-label="Fechar">×</button>
+  <span class="count" id="lb-count"></span>
+  <button class="nav-btn prev" type="button" aria-label="Anterior">‹</button>
+  <button class="nav-btn next" type="button" aria-label="Próximo">›</button>
+  <figure><div id="lb-media"></div><figcaption></figcaption></figure>
+  <div class="acts"><a class="btn btn--zap" id="lb-zap" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg><span>Quero esse</span></a></div>
+</dialog>
+
+<script>
+/* ======================= CONFIGURAÇÃO ======================= */
+const NUMERO_ZAP = "5535992276749";
+
+/* VITRINE
+   Para colocar a foto: salve a imagem na pasta "fotos" e preencha src, ex: src: "fotos/conjunto-01.jpg"
+   Enquanto src estiver vazio, aparece um espaço reservado bonito no lugar da foto.
+   cat = conjuntos | vestidos | blusas | saias | acessorios */
+const VITRINE = [
+  { ref: "01", cat: "conjuntos",  nome: "Conjunto",      src: "" },
+  { ref: "02", cat: "vestidos",   nome: "Vestido",       src: "" },
+  { ref: "03", cat: "blusas",     nome: "Blusa",         src: "" },
+  { ref: "04", cat: "saias",      nome: "Saia",          src: "" },
+  { ref: "05", cat: "acessorios", nome: "Bolsa",         src: "" },
+  { ref: "06", cat: "conjuntos",  nome: "Conjunto",      src: "" },
+  { ref: "07", cat: "vestidos",   nome: "Vestido",       src: "" },
+  { ref: "08", cat: "acessorios", nome: "Bijuteria",     src: "" },
+  { ref: "09", cat: "blusas",     nome: "Blusa",         src: "" },
+  { ref: "10", cat: "saias",      nome: "Calça",         src: "" },
+  { ref: "11", cat: "conjuntos",  nome: "Conjunto",      src: "" },
+  { ref: "12", cat: "acessorios", nome: "Cinto",         src: "" },
+];
+
+/* Fotos do topo (número de referência das peças da vitrine, até 3) */
+const TOPO = ["01", "02", "05"];
+
+/* PROVADOR: vídeos das peças no corpo. Ex: { video: "videos/look-1.mp4", capa: "videos/look-1.jpg" } */
+const VIDEOS = [
+  { video: "", capa: "" }, { video: "", capa: "" }, { video: "", capa: "" },
+  { video: "", capa: "" }, { video: "", capa: "" }, { video: "", capa: "" },
+];
+
+/* FEEDBACKS: prints de mensagens de clientes. Ex: "fotos/feedback-1.jpg" */
+const FEEDBACKS = ["", "", "", ""];
+
+const CATEGORIAS = { todas: "Todas", conjuntos: "Conjuntos", vestidos: "Vestidos", blusas: "Blusas", saias: "Saias e calças", acessorios: "Acessórios" };
+const TAMANHOS = ["PP", "P", "M", "G", "GG"];
+/* ============================================================ */
+
+const zapLink = msg => "https://wa.me/" + NUMERO_ZAP + "?text=" + encodeURIComponent(msg);
+const zapSvg = '<svg aria-hidden="true"><use href="#i-zap"/></svg>';
+const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const msgPeca = p => `Olá! Vim pelo site da Puro Charme e gostei da peça Ref. ${p.ref} (${p.nome}). Quais tamanhos e cores vocês têm?`;
+document.querySelectorAll("[data-zap]").forEach(a => a.href = zapLink(a.dataset.zap));
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+/* espaço reservado: cores e ícones variam */
+const TONS = ["", "v2", "v3"];
+function reservado(texto, icone, i = 0) {
+  return `<div class="ph ${TONS[i % 3]}"><svg aria-hidden="true"><use href="#i-${icone}"/></svg>${texto}</div>`;
+}
+const iconePeca = p => p.cat === "acessorios" ? "bag" : "hanger";
+function foto(box, src, alt, ph) {
+  if (!src) { box.insertAdjacentHTML("afterbegin", ph); return; }
+  const im = new Image(); im.alt = alt; im.loading = "lazy"; im.decoding = "async"; im.src = src;
+  im.onerror = () => { im.remove(); box.insertAdjacentHTML("afterbegin", ph); };
+  box.prepend(im);
+}
+
+/* ---------- lightbox ---------- */
+const lb = document.getElementById("lightbox"), lbMedia = document.getElementById("lb-media"); let lbLista = [], lbI = 0;
+function abrir(lista, i) { lbLista = lista; lbI = i; mostrar(); lb.showModal(); }
+function mostrar() {
+  const it = lbLista[lbI];
+  lbMedia.innerHTML = it.video ? `<video controls playsinline autoplay src="${it.video}" poster="${it.src || ""}"></video>`
+    : it.src ? `<img src="${it.src}" alt="${it.nome}">` : reservado(it.vazio || "Foto em breve", it.icone || "hanger", lbI);
+  lb.querySelector("figcaption").textContent = it.ref ? `Ref. ${it.ref} · ${it.nome}` : it.nome;
+  const z = document.getElementById("lb-zap"); z.hidden = !it.msg; if (it.msg) z.href = zapLink(it.msg);
+  z.querySelector("span").textContent = it.botao || "Quero esse";
+  document.getElementById("lb-count").textContent = `${lbI + 1} / ${lbLista.length}`;
+  lb.querySelectorAll(".nav-btn").forEach(b => b.hidden = lbLista.length < 2);
+}
+const passo = d => { lbI = (lbI + d + lbLista.length) % lbLista.length; mostrar(); };
+lb.querySelector(".prev").onclick = () => passo(-1);
+lb.querySelector(".next").onclick = () => passo(1);
+lb.querySelector(".close").onclick = () => lb.close();
+lb.addEventListener("close", () => lbMedia.innerHTML = "");
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") passo(-1); if (e.key === "ArrowRight") passo(1); });
+let lx = null; lb.addEventListener("pointerdown", e => lx = e.clientX);
+lb.addEventListener("pointerup", e => { if (lx !== null && Math.abs(e.clientX - lx) > 50) passo(e.clientX < lx ? 1 : -1); lx = null; });
+
+/* ---------- vitrine ---------- */
+const shop = document.getElementById("shop"), moreBtn = document.getElementById("more"), filtros = document.getElementById("filters");
+let filtro = "todas", mostrando = 8;
+const lista = () => (filtro === "todas" ? VITRINE : VITRINE.filter(p => p.cat === filtro)).map(p => ({ ...p, msg: msgPeca(p), icone: iconePeca(p), vazio: "Foto da peça" }));
+function renderVitrine() {
+  const l = lista(); shop.innerHTML = "";
+  l.slice(0, mostrando).forEach((p, i) => {
+    const art = document.createElement("article"); art.className = "item"; art.style.animationDelay = (i % 8) * 45 + "ms";
+    art.innerHTML = `<button class="pic" type="button" aria-label="Ampliar ${p.nome}"><span class="ref">Ref. ${p.ref}</span></button>
+      <div class="body"><h3>${p.nome}</h3><a class="want" href="${zapLink(p.msg)}" target="_blank" rel="noopener">${zapSvg}Quero esse</a></div>`;
+    const pic = art.querySelector(".pic"); foto(pic, p.src, p.nome, reservado("Foto da peça", p.icone, VITRINE.indexOf(VITRINE.find(v => v.ref === p.ref))));
+    pic.onclick = () => abrir(l, i);
+    shop.appendChild(art);
+  });
+  moreBtn.parentElement.hidden = l.length <= mostrando;
+  moreBtn.textContent = `Ver mais peças (${l.length - mostrando})`;
+}
+Object.entries(CATEGORIAS).forEach(([k, v]) => {
+  const n = k === "todas" ? VITRINE.length : VITRINE.filter(p => p.cat === k).length;
+  if (!n) return;
+  const b = document.createElement("button"); b.type = "button"; b.className = "filter"; b.setAttribute("aria-pressed", k === filtro); b.textContent = v;
+  b.onclick = () => { filtro = k; mostrando = 8; filtros.querySelectorAll(".filter").forEach(x => x.setAttribute("aria-pressed", x === b)); renderVitrine(); };
+  filtros.appendChild(b);
+});
+moreBtn.onclick = () => { mostrando += 8; renderVitrine(); };
+renderVitrine();
+
+/* ---------- colagem do topo ---------- */
+document.querySelectorAll("#collage .frame").forEach((f, i) => {
+  const p = VITRINE.find(v => v.ref === TOPO[i]) || {};
+  foto(f, p.src, p.nome || "", reservado(i === 0 ? "Foto do look" : "Foto", i === 2 ? "bag" : "hanger", i));
+});
+
+/* ---------- frase que acende palavra por palavra ---------- */
+const man = document.getElementById("manifesto");
+man.innerHTML = man.textContent.split(" ").map(w => `<span>${w}</span>`).join(" ");
+const palavras = man.querySelectorAll("span");
+function acender() {
+  const r = man.getBoundingClientRect(), prog = Math.min(Math.max((innerHeight * .85 - r.top) / (r.height + innerHeight * .35), 0), 1);
+  palavras.forEach((w, i) => w.classList.toggle("on", calmo || i < Math.ceil(prog * palavras.length)));
+}
+
+/* ---------- provador ---------- */
+const reel = document.getElementById("reel");
+const vLista = VIDEOS.map((v, i) => ({ video: v.video, src: v.capa, nome: `Provador · vídeo ${i + 1}`, icone: "play", vazio: "Vídeo do provador",
+  msg: `Olá! Vim pelo site da Puro Charme e gostei do look do vídeo ${i + 1} do Provador. Quais tamanhos vocês têm?`, botao: "Quero esse look" }));
+vLista.forEach((v, i) => {
+  const c = document.createElement("article"); c.className = "clip";
+  c.innerHTML = `<button class="play" type="button" aria-label="Assistir ${v.nome}"><span class="num">Vídeo ${i + 1}</span>
+      ${v.video ? `<video muted loop playsinline preload="none" poster="${v.src}" src="${v.video}"></video>` : reservado("Vídeo do provador", "play", i + 1)}</button>
+    <a class="want" href="${zapLink(v.msg)}" target="_blank" rel="noopener">${zapSvg}Quero esse look</a>`;
+  c.querySelector(".play").onclick = () => { if (!reel.moved) abrir(vLista, i); };
+  reel.appendChild(c);
+});
+if ("IntersectionObserver" in window && !calmo) {
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: .6 });
+  reel.querySelectorAll("video").forEach(v => vio.observe(v));
+}
+let rx = null, rs = 0;
+reel.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") return; rx = e.clientX; rs = reel.scrollLeft; reel.moved = false; });
+addEventListener("pointermove", e => { if (rx === null) return; const dx = e.clientX - rx; if (Math.abs(dx) > 6) { reel.moved = true; reel.classList.add("drag"); } reel.scrollLeft = rs - dx; });
+addEventListener("pointerup", () => { if (rx === null) return; rx = null; reel.classList.remove("drag"); setTimeout(() => reel.moved = false, 50); });
+const passoReel = d => reel.scrollBy({ left: d * (reel.querySelector(".clip").offsetWidth + 24) * 2, behavior: "smooth" });
+document.getElementById("reel-prev").onclick = () => passoReel(-1);
+document.getElementById("reel-next").onclick = () => passoReel(1);
+
+/* ---------- feedbacks ---------- */
+const prints = document.getElementById("prints");
+const fLista = FEEDBACKS.map((src, i) => ({ src, nome: "Feedback de cliente", icone: "chat", vazio: "Print do feedback" }));
+fLista.forEach((f, i) => {
+  const b = document.createElement("button"); b.type = "button"; b.className = "print"; b.setAttribute("aria-label", "Ampliar feedback " + (i + 1));
+  foto(b, f.src, "Print de mensagem de cliente", reservado("Print do feedback", "chat", i));
+  b.onclick = () => abrir(fLista, i); prints.appendChild(b);
+});
+
+/* ---------- monte seu pedido ---------- */
+const escolha = { peca: "Conjunto", tam: "M", cor: "" };
+function botoes(box, itens, chave, extra = "") {
+  box.innerHTML = itens.map(v => `<button type="button" class="opt ${extra}" aria-pressed="${escolha[chave] === v}">${v}</button>`).join("");
+  box.querySelectorAll("button").forEach(b => b.onclick = () => { escolha[chave] = b.textContent; box.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); montar(); });
+}
+botoes(document.getElementById("o-prod"), ["Conjunto", "Vestido", "Blusa", "Saia", "Calça", "Acessório"], "peca");
+botoes(document.getElementById("o-size"), TAMANHOS, "tam", "size");
+document.getElementById("o-cor").addEventListener("input", e => { escolha.cor = e.target.value.trim(); montar(); });
+function montar() {
+  const tam = escolha.peca === "Acessório" ? "" : `, tamanho ${escolha.tam}`;
+  const msg = `Olá! Vim pelo site da Puro Charme e procuro: ${escolha.peca.toLowerCase()}${tam}${escolha.cor ? ", " + escolha.cor : ""}. O que vocês têm disponível?`;
+  const b = document.getElementById("bubble"); const agora = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  b.textContent = msg; b.insertAdjacentHTML("beforeend", `<time>${agora} ✓✓</time>`);
+  b.style.animation = "none"; b.offsetWidth; b.style.animation = "";
+  document.getElementById("o-send").href = zapLink(msg);
+}
+montar();
+
+/* ---------- aparecer ao rolar ---------- */
+const alvos = document.querySelectorAll(".rv-t");
+if ("IntersectionObserver" in window && !calmo) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  alvos.forEach(a => io.observe(a));
+} else alvos.forEach(a => a.classList.add("in"));
+
+/* ---------- título do topo sempre cabendo ---------- */
+const h1 = document.querySelector(".hero h1");
+function caberTitulo() {
+  h1.style.fontSize = "";
+  const base = parseFloat(getComputedStyle(h1).fontSize), largura = h1.clientWidth;
+  const maior = Math.max(...[...h1.querySelectorAll(".ln > span")].map(s => s.getBoundingClientRect().width));
+  if (maior > largura) h1.style.fontSize = (base * largura / maior * .98).toFixed(1) + "px";
+}
+caberTitulo(); document.fonts && document.fonts.ready.then(caberTitulo); addEventListener("resize", caberTitulo);
+
+/* ---------- rolagem ---------- */
+const root = document.documentElement; let tk = false;
+function rolar() { root.style.setProperty("--p", (scrollY / (root.scrollHeight - innerHeight)).toFixed(4)); acender(); tk = false; }
+addEventListener("scroll", () => { if (!tk) { tk = true; requestAnimationFrame(rolar); } }, { passive: true });
+rolar();
+</script>
+</body>
+</html>
